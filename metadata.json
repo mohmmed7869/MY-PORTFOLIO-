@@ -1,0 +1,6 @@
+{
+  "name": "ملف أعمال المبرمج | Developer Portfolio Studio",
+  "description": "منصة بورتفوليو احترافية للمبرمجين لعرض المشاريع الهندسية، الشهادات المهنية، الصورة الشخصية، وأفكار تطوير ملف الأعمال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
